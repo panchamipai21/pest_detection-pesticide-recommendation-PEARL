@@ -1,0 +1,8 @@
+streamlit
+tensorflow==2.14.0
+pillow
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
